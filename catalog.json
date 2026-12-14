@@ -1,0 +1,12 @@
+{
+  "slug": "higgsfield-mcp",
+  "name": "Higgsfield MCP for AI product videos",
+  "category": "video",
+  "summary": "Connect the official Higgsfield MCP server to Claude, Cursor or Claude Code and make product ad videos: frame, check, video.",
+  "usedIn": [
+    "Badstueshop"
+  ],
+  "language": "Markdown",
+  "needs": [],
+  "deployable": false
+}
