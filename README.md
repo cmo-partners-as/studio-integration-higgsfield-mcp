@@ -101,4 +101,4 @@ This is a guide, not a web app, so it has no Deploy button. Browse the template 
 
 ## Credit
 
-Built by CMO Partners. **Used in:** Badstueshop.
+Built by CMO Partners. **Used in:** [Badstueshop](https://badstueshop.no/).
